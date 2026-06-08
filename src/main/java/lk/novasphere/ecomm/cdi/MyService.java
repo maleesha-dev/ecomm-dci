@@ -7,6 +7,6 @@ import java.io.Serializable;
 @ApplicationScoped
 public class MyService implements Serializable {
     public void doSomething() {
-        System.out.println("MyService do-Something..." + this);
+        System.out.println("MyService doSomething..." + this);
     }
 }
